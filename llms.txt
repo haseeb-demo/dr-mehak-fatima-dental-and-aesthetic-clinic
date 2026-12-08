@@ -1,0 +1,9 @@
+# /Dr Mehak Fatima Dental And Aesthetic Clinic/
+
+Canonical Origin: https://haseeb-demo.github.io/dr-mehak-fatima-dental-and-aesthetic-clinic
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/dr-mehak-fatima-dental-and-aesthetic-clinic/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/dr-mehak-fatima-dental-and-aesthetic-clinic/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/dr-mehak-fatima-dental-and-aesthetic-clinic/robots.txt): Crawler rules and permissions.
